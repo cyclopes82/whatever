@@ -1,0 +1,26 @@
+What You'll Do
+
+The Delivery Manager – Engineering leads the analytics engineering team with a primary focus on feature engineering and feature lifecycle management to improve the efficiency and scalability of analytics and machine learning initiatives. The role is responsible for establishing and maturing a reusable feature store by applying proven feature engineering practices such as encoding, scaling, and imputation, aligned with evolving industry and consulting standards. Working closely with cross-functional teams across product, technology, and delivery, this role prioritizes feature readiness and standardization to enable faster, more reliable productionization of analytics and ML models, while not directly owning model development or deployment activities.
+
+Core Skills
+
+Leads analytics engineering teams to deliver analytics-ready datasets, following established Exploratory Data Analysis Techniques along with technical feasibility, scalability, and integration with enterprise systems.
+Requires hands-on expertise across Data & Analytics engineering at enterprise scale.
+Mentor the team on building reusable Enterprise data pipelines using software engineering practices including CI/CD concepts, Test Driven Development practices, and Secure Coding practices.
+Drive adoption of GenAI capabilities in the SDLC for efficiency and quality.
+Experience of working with cross-functional teams across Data Engineering, Machine Learning Operations, and Data Scientists to deliver analytics outcomes.
+Strong understanding of Feature Engineering and ability to mature the feature store capabilities at par with the Industry/Consulting standards.
+Adept with Model Lifecycle Management practices along with demonstrated ability to position data for training / inference pipelines.
+Lead teams in implementing cutting-edge capabilities through vendor PoCs, architecture reviews, risk assessments, and user onboarding.
+Must have – Python, Snowflake, AWS Glue, PySpark.
+
+Nice to Have Skills
+
+Led development and performance optimization of AWS Glue PySpark jobs, effectively managing distributed compute resources and worker nodes to process high-volume datasets efficiently.
+Familiarity with data science development practices, including AWS SageMaker and model deployment and monitoring approaches, without direct ownership of deployment.
+Proven experience designing enterprise-grade feature stores and enabling production use of third-party feature store solutions on cloud platforms.
+Experience with enterprise cloud data warehouse solutions like Snowflake and awareness of evolving vendor technology roadmaps.
+
+Who You Are
+
+Education: Graduate – Bachelor's degree or Master's degree (B.E. / B.Tech / M.S. / M.Tech / MCA) in Computer Science, Technology, Engineering, Mathematics, or a related subject area.
